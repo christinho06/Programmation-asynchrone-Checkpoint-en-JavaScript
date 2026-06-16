@@ -1,0 +1,9 @@
+{
+  "name": "async-await-checkpoint",
+  "version": "1.0.0",
+  "description": "Async/Await — itération, appels API, erreurs, chaînage, parallèle",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
